@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Ficha de Personagem - Anime</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ficha de Personagem - Anime</h1>
+    <img id="personagem" src="ele.png" alt="Personagem Anime">
+
+    <div class="buttons">
+      <button onclick="trocarPersonagem()">Trocar Personagem</button>
+      <button onclick="mostrarInfo()">Mostrar Informações</button>
+    </div>
+
+    <div id="info" class="hidden">
+      <p><strong>Nome:</strong> <span id="nome">L Lawliet</span></p>
+      <p><strong>QI:</strong> <span id="QI">Cerca de 120-130</span></p>
+      <p><strong>Bolso:</strong> <span id="bolso">Doces</span></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
